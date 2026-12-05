@@ -1,64 +1,474 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Feliz cumpleaños, Tilín 💖</title>
+
 <style>
-:root{--pink:#ff3e9d;--violet:#743cff;--cyan:#35d8e8;--ink:#100b20;--cream:#fff7fb}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--cream);font-family:Arial,Helvetica,sans-serif}
-.hero{min-height:100svh;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;padding:30px 18px;background:radial-gradient(ellipse at 15% 15%,#6623a8 0,transparent 42%),radial-gradient(ellipse at 85% 80%,#063d63 0,transparent 42%),linear-gradient(135deg,#130b27,#26103d 55%,#081c32)}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,#ff3e9d22 50%,transparent 70%);transform:skewY(-12deg)}
-.glow{position:absolute;border-radius:50%;filter:blur(3px);opacity:.7}.g1{width:230px;height:230px;background:#ff3e9d55;top:-90px;right:-60px}.g2{width:260px;height:260px;background:#35d8e855;bottom:-130px;left:-80px}
-.content{position:relative;z-index:1;max-width:760px}.tag{letter-spacing:.35em;font-size:11px;font-weight:bold;color:var(--cyan);text-transform:uppercase}
-h1{font-size:clamp(3.7rem,13vw,8rem);line-height:.85;margin:24px 0 20px;letter-spacing:-.07em}h1 span{display:block;color:var(--pink);font-style:italic;text-shadow:0 0 28px #ff3e9d66}
-.sub{font-size:13px;letter-spacing:.22em;color:#e9d9ff}.btn{display:inline-block;margin-top:34px;border-radius:40px;padding:15px 27px;background:linear-gradient(90deg,var(--pink),var(--violet));color:white;text-decoration:none;font-weight:bold;letter-spacing:.08em;box-shadow:0 8px 28px #ff3e9d44}
-.sticker{position:absolute;font-size:clamp(2rem,6vw,4rem);filter:drop-shadow(0 0 14px #ff3e9d66);animation:float 4s ease-in-out infinite}.s1{left:8%;top:18%}.s2{right:8%;top:25%;animation-delay:1s}.s3{left:12%;bottom:15%;animation-delay:2s}.s4{right:12%;bottom:13%;animation-delay:.5s}
-@keyframes float{50%{transform:translateY(-16px) rotate(8deg)}}
-main{max-width:1000px;margin:auto;padding:75px 20px}.kicker{text-align:center;color:var(--cyan);letter-spacing:.3em;text-transform:uppercase;font-size:11px;font-weight:bold}
-h2{text-align:center;font-size:clamp(2.1rem,7vw,3.6rem);margin:12px 0 35px}
-.gallery{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;margin:0 auto 65px;max-width:780px}
-.photo{position:relative;overflow:hidden;border-radius:18px;min-height:230px;background:#291943;border:1px solid #ffffff22}
-.photo img{width:100%;height:100%;min-height:230px;object-fit:cover;display:block;transition:transform .5s}.photo:hover img{transform:scale(1.04)}
-.photo:first-child img{min-height:480px}.photo span{position:absolute;bottom:0;left:0;right:0;padding:30px 15px 14px;background:linear-gradient(transparent,#090615bb);font-size:11px;letter-spacing:.13em}
-.letter{max-width:780px;margin:auto;padding:clamp(26px,6vw,54px);border-radius:22px;background:linear-gradient(145deg,#24123c,#17112e);border:1px solid #ff3e9d77;box-shadow:0 18px 55px #0007;position:relative}
-.letter:before{content:"✦";position:absolute;right:25px;top:15px;color:var(--cyan);font-size:25px}
-.letter p{font-family:Georgia,serif;font-size:clamp(1.02rem,2.6vw,1.2rem);line-height:1.9;color:#f7eafa}.letter .sign{color:#ff8cc5;font-style:italic;font-size:1.3rem;margin-top:28px}
-.joke{margin:60px auto 0;text-align:center;padding:35px 15px;border-top:1px solid #35d8e855;border-bottom:1px solid #ff3e9d66}
-.joke strong{display:block;font-size:clamp(2.4rem,8vw,5rem);letter-spacing:-.05em;color:var(--pink);text-shadow:0 0 25px #ff3e9d55}
-.joke p{max-width:550px;margin:15px auto 0;line-height:1.8;color:#d9c9f1}
-footer{text-align:center;padding:20px 15px 45px;color:#a99bc6;font-size:10px;letter-spacing:.2em}
-@media(max-width:620px){.gallery{grid-template-columns:1fr 1fr}.photo:first-child{grid-column:1/-1}.photo:first-child img{min-height:300px}.photo img{min-height:190px}.s1{left:4%}.s2{right:4%}}
+:root {
+    --pink: #ff3e9d;
+    --violet: #743cff;
+    --cyan: #35d8e8;
+    --ink: #100b20;
+    --cream: #fff7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--cream);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 100svh;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 30px 18px;
+
+    background:
+        radial-gradient(ellipse at 15% 15%, #6623a8 0, transparent 42%),
+        radial-gradient(ellipse at 85% 80%, #063d63 0, transparent 42%),
+        linear-gradient(135deg, #130b27, #26103d 55%, #081c32);
+}
+
+.hero:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        115deg,
+        transparent 30%,
+        #ff3e9d22 50%,
+        transparent 70%
+    );
+    transform: skewY(-12deg);
+}
+
+.glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(3px);
+    opacity: .7;
+}
+
+.g1 {
+    width: 230px;
+    height: 230px;
+    background: #ff3e9d55;
+    top: -90px;
+    right: -60px;
+}
+
+.g2 {
+    width: 260px;
+    height: 260px;
+    background: #35d8e855;
+    bottom: -130px;
+    left: -80px;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px;
+}
+
+.tag {
+    letter-spacing: .35em;
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--cyan);
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(3.7rem, 13vw, 8rem);
+    line-height: .85;
+    margin: 24px 0 20px;
+    letter-spacing: -.07em;
+}
+
+h1 span {
+    display: block;
+    color: var(--pink);
+    font-style: italic;
+    text-shadow: 0 0 28px #ff3e9d66;
+}
+
+.sub {
+    font-size: 13px;
+    letter-spacing: .22em;
+    color: #e9d9ff;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 34px;
+    border-radius: 40px;
+    padding: 15px 27px;
+    background: linear-gradient(90deg, var(--pink), var(--violet));
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: .08em;
+    box-shadow: 0 8px 28px #ff3e9d44;
+}
+
+.sticker {
+    position: absolute;
+    font-size: clamp(2rem, 6vw, 4rem);
+    filter: drop-shadow(0 0 14px #ff3e9d66);
+    animation: float 4s ease-in-out infinite;
+}
+
+.s1 { left: 8%; top: 18%; }
+.s2 { right: 8%; top: 25%; animation-delay: 1s; }
+.s3 { left: 12%; bottom: 15%; animation-delay: 2s; }
+.s4 { right: 12%; bottom: 13%; animation-delay: .5s; }
+
+@keyframes float {
+    50% {
+        transform: translateY(-16px) rotate(8deg);
+    }
+}
+
+/* CONTENIDO */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 75px 20px;
+}
+
+.kicker {
+    text-align: center;
+    color: var(--cyan);
+    letter-spacing: .3em;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    font-size: clamp(2.1rem, 7vw, 3.6rem);
+    margin: 12px 0 35px;
+}
+
+/* GALERÍA */
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 16px;
+    margin: 0 auto 65px;
+    max-width: 780px;
+}
+
+.photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    min-height: 230px;
+    background: #291943;
+    border: 1px solid #ffffff22;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s;
+}
+
+.photo:hover img {
+    transform: scale(1.04);
+}
+
+.photo:first-child img {
+    min-height: 480px;
+}
+
+.photo span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px 15px 14px;
+    background: linear-gradient(transparent, #090615bb);
+    font-size: 11px;
+    letter-spacing: .13em;
+}
+
+/* CARTA */
+
+.letter {
+    max-width: 780px;
+    margin: auto;
+    padding: clamp(26px, 6vw, 54px);
+    border-radius: 22px;
+    background: linear-gradient(145deg, #24123c, #17112e);
+    border: 1px solid #ff3e9d77;
+    box-shadow: 0 18px 55px #0007;
+    position: relative;
+}
+
+.letter:before {
+    content: "✦";
+    position: absolute;
+    right: 25px;
+    top: 15px;
+    color: var(--cyan);
+    font-size: 25px;
+}
+
+.letter p {
+    font-family: Georgia, serif;
+    font-size: clamp(1.02rem, 2.6vw, 1.2rem);
+    line-height: 1.9;
+    color: #f7eafa;
+}
+
+.letter .sign {
+    color: #ff8cc5;
+    font-style: italic;
+    font-size: 1.3rem;
+    margin-top: 28px;
+}
+
+/* MENSAJE FINAL */
+
+.joke {
+    margin: 60px auto 0;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 1px solid #35d8e855;
+    border-bottom: 1px solid #ff3e9d66;
+}
+
+.joke strong {
+    display: block;
+    font-size: clamp(2.4rem, 8vw, 5rem);
+    letter-spacing: -.05em;
+    color: var(--pink);
+    text-shadow: 0 0 25px #ff3e9d55;
+}
+
+.joke p {
+    max-width: 550px;
+    margin: 15px auto 0;
+    line-height: 1.8;
+    color: #d9c9f1;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 20px 15px 45px;
+    color: #a99bc6;
+    font-size: 10px;
+    letter-spacing: .2em;
+}
+
+/* CELULARES */
+
+@media (max-width: 620px) {
+
+    .gallery {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .photo:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .photo:first-child img {
+        min-height: 300px;
+    }
+
+    .photo img {
+        min-height: 190px;
+    }
+
+    .s1 { left: 4%; }
+    .s2 { right: 4%; }
+}
 </style>
 </head>
+
 <body>
+
+<!-- PORTADA -->
+
 <section class="hero">
- <div class="glow g1"></div><div class="glow g2"></div>
- <div class="sticker s1">✦</div><div class="sticker s2">♫</div><div class="sticker s3">💖</div><div class="sticker s4">✧</div>
- <div class="content"><div class="tag">Hoy se celebra a una estrella</div>
- <h1>Feliz cumple,<span>Tilín.</span></h1>
- <div class="sub">EDICIÓN ESPECIAL · MALUMA BEBÉ ✦</div>
- <a class="btn" href="#carta">ABRIR TU SORPRESA</a></div>
+
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+
+    <div class="sticker s1">✦</div>
+    <div class="sticker s2">♫</div>
+    <div class="sticker s3">💖</div>
+    <div class="sticker s4">✧</div>
+
+    <div class="content">
+
+        <div class="tag">
+            Hoy se celebra a una estrella
+        </div>
+
+        <h1>
+            Feliz cumple,
+            <span>Tilín.</span>
+        </h1>
+
+        <div class="sub">
+            EDICIÓN ESPECIAL · MALUMA BEBÉ ✦
+        </div>
+
+        <a class="btn" href="#carta">
+            ABRIR TU SORPRESA
+        </a>
+
+    </div>
+
 </section>
+
+
+<!-- CONTENIDO PRINCIPAL -->
+
 <main id="carta">
- <div class="kicker">Con vibra de estrella</div><h2>El cumpleañero del año</h2>
- <section class="gallery" aria-label="Fotos de Ian">
-  <div class="photo"><img src="fotos/ian1.webp" alt="Ian"><span>EL PROTAGONISTA ✦</span></div>
-  <div class="photo"><img src="fotos/ian2.webp" alt="Ian"><span>PURO FLOW 😎</span></div>
-  <div class="photo"><img src="fotos/ian3.webp" alt="Ian"><span>MALUMA BEBÉ 😂</span></div>
- </section>
- <div class="kicker"></div><h2>PARA TI AMIGO MIO.</h2>
- <article class="letter">
-  <p>Feliz cumpleaños, Tilín. ❤️</p>
-  <p>Quién diría que terminarías convirtiéndote en una de las personas con las que más me gusta hablar. Gracias por las pláticas, las risas, la confianza y por estar ahí. No sé si te lo digo mucho, pero realmente valoro tenerte en mi vida.</p>
-  <p>Me alegra que últimamente hayamos compartido tantos momentos. Espero que sepas que puedes contar conmigo, así como yo sé que puedo confiar en ti. Gracias por ser ese amigo con el que puedo hablar de cualquier cosa y simplemente ser yo.</p>
-  <p>Deseo que este nuevo año de vida te traiga muchísimas cosas bonitas, oportunidades, salud, risas y razones para sentirte orgulloso de ti. Que nunca te falten personas que te quieran bien como debe de ser jijiji</p>
-  <p>No cambies esa forma tan tuya de ser. Disfruta muchísimo tu día, cumple muchos más y sigue siendo Maluma Beby jajaja. 😂</p>
-  <p class="sign">Tqm tilin. ❤️<br>— Jennifer</p>
- </article>
- <section class="joke"><div class="kicker">Un título que nadie te puede quitar</div>
- <strong>IAN</strong><p>Elegido, amado y bendecido por Dios. Que nunca olvides el propósito tan bonito que Él tiene para tu vida </p></section>
+
+    <div class="kicker">
+        Con vibra de estrella
+    </div>
+
+    <h2>
+        El cumpleañero del año
+    </h2>
+
+
+    <!-- GALERÍA DE FOTOS -->
+
+    <section class="gallery" aria-label="Fotos de Ian">
+
+        <div class="photo">
+            <img src="ian1.webp" alt="Ian">
+            <span>EL PROTAGONISTA ✦</span>
+        </div>
+
+        <div class="photo">
+            <img src="ian2.webp" alt="Ian">
+            <span>PURO FLOW 😎</span>
+        </div>
+
+        <div class="photo">
+            <img src="ian3.webp" alt="Ian">
+            <span>MALUMA BEBÉ 😂</span>
+        </div>
+
+    </section>
+
+
+    <!-- CARTA PERSONALIZADA -->
+
+    <div class="kicker"></div>
+
+    <h2>
+        PARA TI AMIGO MIO.
+    </h2>
+
+    <article class="letter">
+
+        <p>
+            Feliz cumpleaños, Tilín. ❤️
+        </p>
+
+        <p>
+            Quién diría que terminarías convirtiéndote
+            en una de las personas con las que más me gusta
+            hablar. Gracias por las pláticas, las risas,
+            la confianza y por estar ahí. No sé si te lo
+            digo mucho, pero realmente valoro tenerte
+            en mi vida.
+        </p>
+
+        <p>
+            Me alegra que últimamente hayamos compartido
+            tantos momentos. Espero que sepas que puedes
+            contar conmigo, así como yo sé que puedo confiar
+            en ti. Gracias por ser ese amigo con el que
+            puedo hablar de cualquier cosa y simplemente
+            ser yo.
+        </p>
+
+        <p>
+            Deseo que este nuevo año de vida te traiga
+            muchísimas cosas bonitas, oportunidades,
+            salud, risas y razones para sentirte orgulloso
+            de ti. Que nunca te falten personas que te
+            quieran bien como debe de ser jijiji.
+        </p>
+
+        <p>
+            No cambies esa forma tan tuya de ser.
+            Disfruta muchísimo tu día, cumple muchos más
+            y sigue siendo Maluma Beby jajaja. 😂
+        </p>
+
+        <p class="sign">
+            Tqm tilin. ❤️
+            <br>
+            — Jennifer
+        </p>
+
+    </article>
+
+
+    <!-- MENSAJE FINAL -->
+
+    <section class="joke">
+
+        <div class="kicker">
+            Un título que nadie te puede quitar
+        </div>
+
+        <strong>IAN</strong>
+
+        <p>
+            Elegido, amado y bendecido por Dios.
+            Que nunca olvides el propósito tan bonito
+            que Él tiene para tu vida.
+        </p>
+
+    </section>
+
 </main>
-<footer>de mua para ti  <span style="color:#ff3e9d">♥</span></footer>
-</body></html>
+
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+    de mua para ti <span style="color:#ff3e9d">♥</span>
+</footer>
+
+</body>
+</html>
